@@ -1,0 +1,20 @@
+
+{
+  "name": "HEARTBEAT - Our Little Universe",
+  "short_name": "HEARTBEAT",
+  "description": "A little love connection across the distance.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#10091E",
+  "theme_color": "#160B29",
+  "icons": [
+    {
+      "src": "./icons/heart.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
