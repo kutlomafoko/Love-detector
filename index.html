@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#160B29">
+    <meta name="description" content="A little love connection across the distance.">
+
+    <title>HEARTBEAT | Our Little Universe</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <link rel="manifest" href="./manifest.json">
+
+    <link rel="icon" href="./icons/heart.svg" type="image/svg+xml">
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <div class="particles" id="particles"></div>
+
+    <header class="top-bar">
+        <a href="#" class="logo">
+            <span class="logo-heart">♥</span>
+            HEARTBEAT
+        </a>
+
+        <div class="connection-status">
+            <span class="status-dot"></span>
+            <span id="connectionText">Your little universe</span>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <section class="hero">
+
+            <p class="eyebrow">A CONNECTION BEYOND DISTANCE</p>
+
+            <h1>
+                Even miles apart,
+                <span>our hearts connect.</span>
+            </h1>
+
+            <p class="intro">
+                A little reminder that someone,
+                somewhere, is thinking about you.
+            </p>
+
+            <div class="heart-area">
+
+                <div class="heart-orbit orbit-one"></div>
+                <div class="heart-orbit orbit-two"></div>
+
+                <div class="heart-glow"></div>
+
+                <button class="main-heart" id="sendLove"
+                    aria-label="Send love">
+                    <span>♥</span>
+                </button>
+
+                <div class="heart-caption">
+                    <span>YOUR LITTLE LOVE SIGNAL</span>
+                </div>
+
+            </div>
+
+            <h2 class="miss-title">Missing someone?</h2>
+
+            <p class="miss-description">
+                Let him know he's on your mind.
+            </p>
+
+            <button class="send-button" id="openMessages">
+                <span>♥</span>
+                SEND HIM LOVE
+                <span>↗</span>
+            </button>
+
+        </section>
+
+        <section class="message-panel" id="messagePanel">
+
+            <div class="panel-heading">
+                <div>
+                    <p class="eyebrow">A LITTLE SURPRISE</p>
+                    <h2>Choose your message</h2>
+                </div>
+
+                <button class="close-button" id="closeMessages"
+                    aria-label="Close">×</button>
+            </div>
+
+            <div class="message-options">
+
+                <button class="message-option"
+                    data-message="I miss you so much. 💜">
+                    <span>💜</span>
+                    I miss you so much.
+                </button>
+
+                <button class="message-option"
+                    data-message="I wish you were here with me. 🦋">
+                    <span>🦋</span>
+                    I wish you were here.
+                </button>
+
+                <button class="message-option"
+                    data-message="Just reminding you that you are loved. ❤️">
+                    <span>❤️</span>
+                    You are loved.
+                </button>
+
+                <button class="message-option"
+                    data-message="Sending you a thousand little kisses. 💋">
+                    <span>💋</span>
+                    Sending little kisses.
+                </button>
+
+            </div>
+
+            <textarea id="customMessage"
+                placeholder="Or write your own little message..."
+                maxlength="180"></textarea>
+
+            <button class="confirm-button" id="confirmLove">
+                SEND MY LOVE 💜
+            </button>
+
+            <p class="demo-note" id="demoNote">
+                Preview mode: notifications are not connected yet.
+            </p>
+
+        </section>
+
+        <section class="love-card">
+
+            <span class="mini-heart">♥</span>
+
+            <div>
+                <h3>A little reminder</h3>
+                <p>Distance means so little when someone means so much.</p>
+            </div>
+
+        </section>
+
+        <section class="activity-card">
+            <h3>Our connection</h3>
+
+            <div class="activity-row">
+                <span>💜</span>
+                <div>
+                    <strong>Love signals</strong>
+                    <p id="signalCount">0 signals sent in this preview</p>
+                </div>
+            </div>
+
+            <div class="activity-row">
+                <span>✨</span>
+                <div>
+                    <strong>Our little universe</strong>
+                    <p>Connected by love, not distance.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <div class="toast" id="toast"></div>
+
+    <footer>
+        MADE WITH LOVE 💜 · HEARTBEAT
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
